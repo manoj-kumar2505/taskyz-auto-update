@@ -16,9 +16,9 @@
       </description>
       <!-- macOS Build (.zip containing Taskyz.app) -->
       <enclosure
-        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.3/Taskyz-mac-1.7.23.zip"
-        sparkle:edSignature="6VNzsrw8fBqELhmMO0alpSHT1019appFBj8mcIzZ+WwD0EP0/HBTs0xUAPg5I2jmE3fRQoVle/lidWm0U2uAAg=="
-        length="56677572"
+        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.4/Taskyz-mac-1.7.24.zip"
+        sparkle:edSignature="MeuElpsE6rlq/VfI++Mla7CyiDOrHG4cl5KgZUSCsk94o3chWwwdWN9oEvwS/xqH51xDd3/tygARtwtUONZsAA=="
+        length="56650677"
         type="application/octet-stream"
         sparkle:os="macos" />
       <!-- Windows Build (.exe) -->
