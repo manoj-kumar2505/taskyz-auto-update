@@ -23,7 +23,7 @@
         sparkle:os="macos" />
       <!-- Windows Build (.exe) -->
       <enclosure
-        url="https://api.taskyz.com/download/windows"
+        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.4/Taaskyz.exe"
         length="45693967"
         type="application/octet-stream"
         sparkle:os="windows" />
