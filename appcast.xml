@@ -24,7 +24,7 @@
       <!-- Windows Build (.exe) -->
       <enclosure
         url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.4/Taaskyz.exe"
-        length="45693967"
+        length="45697969"
         type="application/octet-stream"
         sparkle:os="windows" />
     </item>
