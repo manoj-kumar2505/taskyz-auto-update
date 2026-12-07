@@ -5,7 +5,7 @@
     <item>
       <title>Version 1.7.2</title>
       <pubDate>Mon, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <sparkle:version>174</sparkle:version>
+      <sparkle:version>175</sparkle:version>
       <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
       <description>
         <![CDATA[
@@ -16,15 +16,15 @@
       </description>
       <!-- macOS Build (.zip containing Taskyz.app) -->
       <enclosure
-        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.4/Taskyz-mac-1.7.24.zip"
-        sparkle:edSignature="MeuElpsE6rlq/VfI++Mla7CyiDOrHG4cl5KgZUSCsk94o3chWwwdWN9oEvwS/xqH51xDd3/tygARtwtUONZsAA=="
-        length="56650677"
+        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/V1.7.5/Taskyz-mac-1.7.25.zip"
+        sparkle:edSignature="jq7MR+1FJkpoBY3jm9AdtSoFSIyVrqFTQaiGGEPq0gEWdWGXTstmPpeJ/KJ6QX4fIN9x19WuFtV3mhQCsB29Dg=="
+        length="56663956"
         type="application/octet-stream"
         sparkle:os="macos" />
       <!-- Windows Build (.exe) -->
       <enclosure
-        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.4/Taaskyz.exe"
-        length="45697969"
+        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/V1.7.5/Taaskyz.exe"
+        length="45695989"
         type="application/octet-stream"
         sparkle:os="windows" />
     </item>
