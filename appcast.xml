@@ -5,7 +5,7 @@
     <item>
       <title>Version 1.7.6</title>
       <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <sparkle:version>176</sparkle:version>
+      <sparkle:version>177</sparkle:version>
       <sparkle:shortVersionString>1.7.6</sparkle:shortVersionString>
       <description>
         <![CDATA[
@@ -16,9 +16,9 @@
       </description>
       <!-- macOS Build (.zip containing Taskyz.app) -->
       <enclosure
-        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.6%2B176/Taskyz-mac-1.7.6+176.zip"
-        sparkle:edSignature="6H0sYLAs1lRnuTiDLcHmiSgN5eN7XR6SKbi+CciVCGikagva4RHy3UcX4CgVfUe718yiYEhtydIbMVDvspP+Bw=="
-        length="57769242"
+        url="https://github.com/manoj-kumar2505/taskyz-auto-update/releases/download/1.7.6%2B176/Taskyz-mac-1.7.6+177.zip"
+        sparkle:edSignature="x7sNPTSkPdkYzWw5jFqt1LCUmZ5ah5bHdYEwzWEm7i4fwZJSqGET99UE81OEaxfeVFLe822BWAMoydLXgRmhBg=="
+        length="57769315"
         type="application/octet-stream"
         sparkle:os="macos" />
       <!-- Windows Build (.exe) -->
